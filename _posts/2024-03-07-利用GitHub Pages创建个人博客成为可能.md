@@ -126,6 +126,3 @@ $ git submodule init
 $ git submodule update
 ```
 命令来将子库下载下来 然后提交即可
-
-#### 3.其他问题?
-邮件给我 
